@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEIA 2027 conference</title>
+<meta name="claude:search" content="Website for an international conference on Wind Engineering and Industrial Aerodynamics in Bengaluru, November 2027, jointly organised by two Ramaiah engineering institutions. Visitors browse twelve technical tracks filtered by theme and by discipline (civil, architecture, aerospace, mechanical, automotive, robotics, EEE, ECE, CSE, design, science), six research approaches from digital twins and AI to field studies, important dates, paper submission and publication plans, fees by participant category, registration and payment links, and sponsorship tiers. Styled like a conference poster with an illustrated sky of wind streamlines, turbines and a tall building.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#1466a3,#0c3d63);--sky2:light-dark(#2f8fd0,#14598c);--bg:light-dark(#ffffff,#0e1a24);--alt:light-dark(#eef6fc,#132634);--ink:light-dark(#0f2232,#e8f1f8);--mute:light-dark(#4a6274,#a6bccb);--line:light-dark(#d3e3ef,#24404f);--acc:#ff6a3d;--acc2:light-dark(#c2410c,#ff8a63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:19px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--mute);max-width:68ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 16px Inter,sans-serif}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#ff5522}
+.btn.o{border-color:currentColor;background:transparent;color:inherit}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:9em!important;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--sky);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:60px}
+nav b{font-family:Archivo,sans-serif;font-size:20px;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;padding:10px 10px;border-radius:8px;font-size:15px;opacity:.92}
+nav .links a:hover{background:rgba(255,255,255,.14)}
+nav .btn{min-height:40px;padding:0 16px;flex:none}
+@media(max-width:700px){nav .btn{display:none}}
+</style>
+<nav aria-label="Main">
+ <div class="wrap">
+  <b>WEIA 2027</b>
+  <div class="links">
+   <a href="#about">About</a><a href="#approach">Methods</a><a href="#tracks">Tracks</a><a href="#dates">Dates</a><a href="#submit">Submission</a><a href="#journals">Publication</a><a href="#register">Registration</a><a href="#sponsors">Sponsors</a><a href="#venue">Venue</a><a href="#contact">Contact</a>
+  </div>
+  <a class="btn p" href="#register">Register</a>
+ </div>
+</nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 100%);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:end}
+.hero h1{font-size:clamp(34px,5vw,54px);margin-bottom:.35em}
+.hero .sub{font-size:18px;opacity:.95;max-width:46ch;margin:0 0 18px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:600;margin-bottom:22px}
+.hero .meta span{display:flex;gap:8px;align-items:center}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(28px,4vw,56px)}
+.hero svg{width:100%;height:auto;display:block}
+.org{margin:0 0 18px;font-size:15px;background:rgba(255,255,255,.12);border-left:4px solid var(--acc);padding:10px 14px;border-radius:0 10px 10px 0;max-width:52ch}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.who span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:999px;font-size:14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .cta{padding-bottom:8px}}
+</style>
+<header class="band hero" id="top">
+ <div class="wrap">
+  <div>
+   <h1>International Conference on Wind Engineering and Industrial Aerodynamics</h1>
+   <p class="sub">From the atmospheric boundary layer to vehicles, plants and robots in the wind: foundational wind science, joined with AI, digital twins, experiments and field studies.</p>
+   <div class="meta"><span>18–20 November 2027</span><span>Bengaluru, India</span><span>Hybrid: in person + online</span></div>
+   <p class="org">Jointly organised by <b>M S Ramaiah Institute of Technology</b> and the <b>Faculty of Engineering and Technology, Ramaiah Technology Campus, Peenya</b></p>
+   <div class="who"><span>Students</span><span>Researchers</span><span>Faculty</span><span>Industry professionals</span><span>Government &amp; agencies</span></div>
+   <div class="cta"><a class="btn p" href="#register">Register now</a><a class="btn o" href="#tracks">Explore the 12 tracks</a></div>
+  </div>
+  <svg viewBox="0 0 640 430" role="img" aria-label="Wind streamlines flowing past a tall building, wind turbines and an industrial plant">
+   <defs>
+    <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#d9ecf8"/></linearGradient>
+    <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#0d3f63"/><stop offset="1" stop-color="#155a8a"/></linearGradient>
+    <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#bfe0f5"/><stop offset="1" stop-color="#6fb2df"/></linearGradient>
+   </defs>
+   <g fill="#ffffff" opacity=".18"><ellipse cx="120" cy="70" rx="70" ry="18"/><ellipse cx="480" cy="46" rx="90" ry="20"/><ellipse cx="560" cy="120" rx="50" ry="12"/></g>
+   <path d="M0 330 Q160 300 320 322 T640 312 V430 H0Z" fill="#0f4c78" opacity=".55"/>
+   <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="2.2">
+    <path class="sl" d="M-10 120 C120 118 190 122 250 120 C300 96 340 92 380 112 C430 128 520 124 650 122" opacity=".85"/>
+    <path class="sl" d="M-10 160 C110 160 200 166 252 170 C276 150 300 146 330 160 C372 180 470 170 650 166" opacity=".7"/>
+    <path class="sl" d="M-10 205 C120 204 200 210 250 214 C268 236 300 246 326 232 C360 214 470 218 650 212" opacity=".7"/>
+    <path class="sl" d="M-10 84 C140 82 300 80 650 86" opacity=".5"/>
+   </g>
+   <g fill="none" stroke="#ff6a3d" stroke-width="2.4" stroke-linecap="round">
+    <path d="M338 150 c18 -10 34 6 22 18 c-12 10 -26 -2 -18 -10"/><path d="M340 214 c18 10 34 -6 22 -18 c-12 -10 -26 2 -18 10"/>
+   </g>
+   <rect x="252" y="96" width="70" height="246" fill="url(#g1)"/>
+   <rect x="296" y="96" width="26" height="246" fill="#a9cbe3"/>
+   <g fill="#5d9cc8" opacity=".75">
+    <rect x="262" y="112" width="10" height="14"/><rect x="278" y="112" width="10" height="14"/><rect x="262" y="140" width="10" height="14"/><rect x="278" y="140" width="10" height="14"/><rect x="262" y="168" width="10" height="14"/><rect x="278" y="168" width="10" height="14"/><rect x="262" y="196" width="10" height="14"/><rect x="278" y="196" width="10" height="14"/><rect x="262" y="224" width="10" height="14"/><rect x="278" y="224" width="10" height="14"/><rect x="262" y="252" width="10" height="14"/><rect x="278" y="252" width="10" height="14"/><rect x="262" y="280" width="10" height="14"/><rect x="278" y="280" width="10" height="14"/>
+   </g>
+   <rect x="284" y="78" width="4" height="18" fill="#ffffff"/>
+   <g>
+    <rect x="452" y="150" width="6" height="190" fill="#ffffff"/>
+    <g class="rot" style="transform-origin:455px 150px">
+     <path d="M455 150 L449 74 Q455 66 461 74Z" fill="#ffffff"/>
+     <path d="M455 150 L449 74 Q455 66 461 74Z" fill="#ffffff" transform="rotate(120 455 150)"/>
+     <path d="M455 150 L449 74 Q455 66 461 74Z" fill="#ffffff" transform="rotate(240 455 150)"/>
+    </g>
+    <circle cx="455" cy="150" r="7" fill="#e3f0f9"/>
+    <rect x="556" y="196" width="5" height="144" fill="#e6f2fa"/>
+    <g class="rot r2" style="transform-origin:558px 196px">
+     <path d="M558 196 L553 138 Q558 132 563 138Z" fill="#e6f2fa"/>
+     <path d="M558 196 L553 138 Q558 132 563 138Z" fill="#e6f2fa" transform="rotate(120 558 196)"/>
+     <path d="M558 196 L553 138 Q558 132 563 138Z" fill="#e6f2fa" transform="rotate(240 558 196)"/>
+    </g>
+    <circle cx="558" cy="196" r="5" fill="#cfe5f4"/>
+   </g>
+   <g>
+    <path d="M40 340 V268 l34 -22 v22 l34 -22 v22 l34 -22 v94Z" fill="url(#g2)"/>
+    <rect x="150" y="226" width="16" height="114" fill="#0d3f63"/>
+    <path d="M152 220 q8 -14 0 -28 q-6 -12 6 -24" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <g fill="#ffcf8a"><rect x="56" y="300" width="14" height="12"/><rect x="88" y="300" width="14" height="12"/><rect x="120" y="300" width="14" height="12"/></g>
+    <g transform="translate(176 306)"><path d="M0 26 Q2 12 18 10 L34 0 Q52 -4 70 2 L86 12 Q100 14 102 26Z" fill="#ff6a3d"/><path d="M38 4 L52 2 L52 12 L30 12Z M58 2 Q68 4 76 12 L58 12Z" fill="#bfe0f5"/><circle cx="24" cy="27" r="7" fill="#0d3f63"/><circle cx="80" cy="27" r="7" fill="#0d3f63"/><path d="M-30 2 C-6 -10 40 -22 108 -2" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="5 6" opacity=".8"/></g></g>
+   </g>
+   <g stroke="#ffffff" stroke-width="3" fill="none" opacity=".9">
+    <path d="M340 340 Q395 300 450 340"/><path d="M500 340 Q540 312 600 340"/>
+   </g>
+   <rect x="0" y="338" width="640" height="6" fill="#ffffff" opacity=".9"/>
+   <rect x="0" y="344" width="640" height="86" fill="#0d3f63" opacity=".55"/><g fill="#ffffff" opacity=".55" font-family="Inter,sans-serif" font-size="12"><text x="20" y="372">Digital twin · AI · Modelling · Experimental · Numerical · Field study</text><text x="20" y="396">Civil · Architecture · Aerospace · Mechanical · Automotive · Robotics · EEE · ECE · CSE · Design · Science</text></g>
+   <g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#ffffff">
+    <text x="232" y="66">Bluff-body wake</text>
+    <text x="430" y="62">Wind energy</text>
+    <text x="40" y="236">Industrial aerodynamics</text>
+   </g>
+  </svg>
+ </div>
+</header>
+<style>
+.sl{stroke-dasharray:10 14;animation:flow 3.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.rot{animation:spin 6s linear infinite}.r2{animation-duration:4.6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+.pillars{display:grid;gap:12px}
+.pillars div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:var(--alt)}
+.pillars i{font-style:normal;font-family:Archivo,sans-serif;font-size:26px;font-weight:800;color:var(--sky);text-align:center}
+:root[data-theme=dark] .pillars i{color:#7cc0ee}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pillars i{color:#7cc0ee}}
+.pillars b{display:block}
+.pillars span{color:var(--mute);font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:22px}
+.stats div b{display:block;font-family:Archivo,sans-serif;font-size:40px;line-height:1;color:var(--acc2)}
+.stats div span{color:var(--mute);font-size:14px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+ <div class="wrap">
+  <div>
+   <h2>A mature field, opened to new technology and new disciplines</h2>
+   <p class="lead">Wind engineering has decades of sound theory and practice behind it. WEIA 2027 keeps that foundation at the centre and puts it alongside the tools now changing the field: high-fidelity simulation, machine learning, sensing and digital twins. Industrial aerodynamics carries the same science to vehicles, industrial plants, energy systems, drones and robots, where flow decides performance, safety and efficiency.</p>
+   <p class="lead">Academia, industry, government laboratories and standards bodies are invited to share research, field experience and practice over three days of keynotes, parallel technical sessions, industry panels, student competitions and an exhibition.</p>
+   <div class="stats"><div><b>12</b><span>technical tracks</span></div><div><b>3</b><span>conference days + 1 workshop day</span></div><div><b>11</b><span>disciplines</span></div><div><b>6</b><span>research approaches</span></div></div>
+  </div>
+  <div class="pillars">
+   <div><i>F</i><p style="margin:0"><b>Foundations</b><span>Wind climate, bluff-body aerodynamics, aeroelasticity, codes and testing</span></p></div>
+   <div><i>T</i><p style="margin:0"><b>Technology</b><span>CFD and AI, sensing and monitoring, wind energy systems</span></p></div>
+   <div><i>I</i><p style="margin:0"><b>Interdisciplinary</b><span>Urban climate and health, multi-hazard resilience, sustainability and policy</span></p></div>
+   <div><i>A</i><p style="margin:0"><b>Industrial aerodynamics</b><span>Plant and infrastructure flows, automotive aerodynamics, robotics and drones in wind</span></p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.mx .wrap{display:grid;gap:30px}
+.mrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:12px}
+.m{border-radius:14px;padding:16px;background:var(--sky);color:#fff}
+.m b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:4px}
+.m span{font-size:14px;opacity:.92}
+.d{border-radius:14px;padding:16px;border:1.5px solid var(--line);background:var(--bg)}
+.d b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:4px;color:var(--acc2)}
+.d span{font-size:14px;color:var(--mute)}
+.mx h3{font-size:22px;margin-bottom:12px}
+</style>
+<section class="band mx" id="approach">
+ <div class="wrap">
+  <div><h2>Every method, every discipline</h2><p class="lead">Papers in every track may use any of these six approaches, and most problems need several of them. The conference brings together eleven disciplines that share wind and industrial problems.</p></div>
+  <div><h3>Research approaches</h3><div class="mrow" id="methods"></div></div>
+  <div><h3>Disciplines featured</h3><div class="mrow" id="discs"></div></div>
+ </div>
+</section>
+
+<style>
+.tracks{background:var(--alt)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{background:var(--bg);border-radius:16px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column}
+.card .k{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.card .n{font-family:Archivo,sans-serif;font-weight:800;font-size:15px;color:var(--acc2)}
+.card .tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--alt);color:var(--mute)}
+.card .ds{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px}.card .ds span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--mute)}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.card li{margin:3px 0}
+.special{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.special div{background:var(--sky);color:#fff;border-radius:16px;padding:20px}
+.special p{margin:0;opacity:.92;font-size:15px}
+</style>
+<section class="band tracks" id="tracks">
+ <div class="wrap">
+  <h2>Twelve tracks, from wind climate to vehicles and robots</h2>
+  <p class="lead">Interdisciplinary papers are welcome in any track. When you submit, choose a primary track and up to two secondary tracks.</p>
+  <div class="chips" role="group" aria-label="Filter tracks by theme" id="chips"></div>
+  <div class="chips" role="group" aria-label="Filter tracks by discipline" id="dchips" style="margin-top:-12px"></div>
+  <div class="grid" id="tgrid"></div>
+  <div class="special">
+   <div><h3>Industry &amp; agency sessions</h3><p>Panels for wind-energy developers, OEMs, consultancies, standards bodies and government R&amp;D labs to present field data, codes in progress and open problems.</p></div>
+   <div><h3>Student design challenge</h3><p>Teams design, simulate or test a wind-resilient structure, a small turbine, a low-drag vehicle or a wind-tolerant drone. Shortlisted teams present at the conference.</p></div>
+   <div><h3>Pre-conference workshops · 17 Nov</h3><p>Hands-on sessions on CFD for wind loads, wind-tunnel practice, ML for wind data and reliability analytics for O&amp;M.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:10px;position:relative}
+.tl div{padding:18px 14px 0 0;border-top:4px solid var(--line);position:relative}
+.tl div::before{content:"";position:absolute;top:-11px;left:0;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--sky)}
+.tl div.hot{border-top-color:var(--acc)}.tl div.hot::before{border-color:var(--acc);background:var(--acc)}
+.tl b{display:block;font-family:Archivo,sans-serif;font-size:20px}
+.tl span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.tl{grid-template-columns:minmax(0,1fr)}.tl div{border-top:0;border-left:4px solid var(--line);padding:0 0 22px 22px}.tl div::before{top:0;left:-11px}.tl div.hot{border-left-color:var(--acc)}}
+.dnote{margin-top:22px;font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="dates">
+ <div class="wrap">
+  <h2>Important dates</h2>
+  <div class="tl" id="tl"></div>
+  <p class="dnote">All deadlines are 23:59 IST.</p>
+ </div>
+</section>
+
+<style>
+.sub2{background:var(--alt)}
+.sub2 .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.steps{counter-reset:s;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{display:block}.steps span{color:var(--mute);font-size:15px}
+.box{background:var(--bg);border-radius:16px;padding:22px;border:1px solid var(--line)}
+.box ul{padding-left:18px;margin:8px 0 0;color:var(--mute)}
+@media(max-width:820px){.sub2 .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sub2" id="submit">
+ <div class="wrap">
+  <div>
+   <h2>Call for papers</h2>
+   <p class="lead">Original, unpublished work: research papers, industry case studies, field measurements, software and dataset papers, and review papers on emerging topics.</p>
+   <ol class="steps">
+    <li><p style="margin:0"><b>Submit an abstract</b><span>300–400 words, with a primary track, your discipline, the approach used (digital twin, AI, modelling, experimental, numerical or field study) and keywords.</span></p></li>
+    <li><p style="margin:0"><b>Send the full paper</b><span>6–10 pages in the conference template, reviewed double-blind by at least two reviewers.</span></p></li>
+    <li><p style="margin:0"><b>Register and present</b><span>At least one author registers for each accepted paper and presents it, in person or online.</span></p></li>
+    <li><p style="margin:0"><b>Extend for a journal</b><span>Selected papers are invited to submit an extended version for a journal special issue.</span></p></li>
+   </ol>
+   <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn p" id="lnk-submit" href="#" target="_blank" rel="noopener">Submission portal</a><a class="btn o" id="lnk-tpl" href="#" target="_blank" rel="noopener">Paper template</a></div>
+   <p class="dnote" id="note-submit"></p>
+  </div>
+  <div class="box">
+   <h3>Who can take part</h3>
+   <ul>
+    <li><b>Students</b> (UG, PG, PhD): papers, posters, student design challenge</li>
+    <li><b>Researchers and faculty</b>: papers, special sessions, session chairs, reviewers</li>
+    <li><b>Industry professionals</b>: case studies, product talks, panels, exhibition</li>
+    <li><b>Government and private agencies</b>: policy and standards sessions, data-sharing talks, partnerships</li>
+   </ul>
+   <h3 style="margin-top:20px">Propose a special session</h3>
+   <p style="color:var(--mute);margin:0">Groups of four to six papers on a focused topic. Send a one-page proposal with the organisers' names, a short scope and possible contributors by 30 April 2027.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:8px}
+.j{border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.j b{display:block;font-size:17px;font-family:Archivo,sans-serif}
+.j .pub{color:var(--mute);font-size:14px}
+.j .fit{margin-top:8px;font-size:14px}
+.j .fit span{display:inline-block;background:var(--alt);border-radius:6px;padding:2px 8px;margin:2px 4px 0 0}
+.proc{margin-top:22px;background:var(--sky);color:#fff;border-radius:16px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.proc p{margin:0;opacity:.93}
+@media(max-width:700px){.proc{grid-template-columns:minmax(0,1fr)}}
+.caveat{font-size:14px;color:var(--mute);margin-top:14px}
+</style>
+<section class="band" id="journals">
+ <div class="wrap">
+  <h2>Proceedings and journal special issues</h2>
+  <p class="lead">All accepted and presented papers go into the conference proceedings. The best papers in each track are invited to submit extended versions to the journals below, where they go through each journal's own peer review.</p>
+  <div class="proc"><div><h3 style="margin:0 0 4px">Conference proceedings</h3><p>Proposed for a Scopus-indexed proceedings series, such as Springer Lecture Notes in Civil Engineering or Lecture Notes in Mechanical Engineering.</p></div></div>
+  <div class="jgrid" id="jgrid"></div>
+  <p class="caveat">Proposed publication partners. Special issues are subject to approval by each journal's editors and will be confirmed on this page.</p>
+ </div>
+</section>
+
+<style>
+.reg{background:var(--alt)}
+table.fees{width:100%;border-collapse:collapse;background:var(--bg);border-radius:16px;overflow:hidden}
+.fees th,.fees td{padding:14px 16px;text-align:right;border-bottom:1px solid var(--line)}
+.fees th:first-child,.fees td:first-child{text-align:left}
+.fees thead th{background:var(--sky);color:#fff;font-weight:600}
+.fees td:first-child b{display:block}.fees td:first-child span{font-size:14px;color:var(--mute)}
+.regcta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:22px}
+.regcta div{background:var(--bg);border-radius:16px;padding:22px;border:1px solid var(--line)}
+.regcta p{color:var(--mute);margin:0 0 14px}
+.inc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.inc span{font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+</style>
+<section class="band reg" id="register">
+ <div class="wrap">
+  <h2>Registration and fees</h2>
+  <p class="lead">Register first, then pay through the secure payment link using your registration ID. Early-bird rates apply to payments received by 10 October 2027.</p>
+  <table class="fees stack" id="fees">
+   <thead><tr><th>Category</th><th>Early bird (India)</th><th>Regular (India)</th><th>Early bird (international)</th><th>Regular (international)</th></tr></thead>
+   <tbody></tbody>
+  </table>
+  <p class="dnote">Proposed fees, inclusive of GST, to be confirmed. Students and research scholars upload a valid ID. One registration covers one paper; each additional paper by the same author is ₹2,000 / US$ 50.</p>
+  <div class="inc"><span>Conference kit</span><span>All sessions and keynotes</span><span>Lunch and refreshments</span><span>Conference dinner</span><span>Certificate</span><span>Digital proceedings</span></div>
+  <div class="regcta">
+   <div><h3>1. Register</h3><p>Fill in your details, category and paper ID. You will get a registration ID by email.</p><a class="btn p" id="lnk-reg" href="#" target="_blank" rel="noopener">Open registration form</a><p class="dnote" id="note-reg" style="margin:10px 0 0"></p></div>
+   <div><h3>2. Pay</h3><p>Pay online by card, UPI or net banking, quoting your registration ID. Keep the receipt for your records.</p><a class="btn p" id="lnk-pay" href="#" target="_blank" rel="noopener">Go to payment</a><p class="dnote" id="note-pay" style="margin:10px 0 0"></p></div>
+   <div><h3>Group and institutional</h3><p>Five or more delegates from one organisation get 10% off. Government and PSU nominations are welcome and can be paid by the institution.</p><a class="btn o" href="#contact">Contact the secretariat</a></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.tiers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin-top:8px}
+.tier{border-radius:16px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column}
+.tier.top{background:var(--sky);color:#fff;border-color:var(--sky)}
+.tier .amt{font-family:Archivo,sans-serif;font-size:28px;font-weight:800;margin:2px 0 8px}
+.tier ul{margin:0;padding-left:18px;font-size:15px}
+.tier:not(.top) ul{color:var(--mute)}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px;margin-top:22px}
+.logos div{height:86px;border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center;padding:8px}
+.partners{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.partners span{background:var(--alt);border-radius:999px;padding:6px 14px;font-size:15px}
+</style>
+<section class="band" id="sponsors">
+ <div class="wrap">
+  <h2>Sponsors, exhibitors and partners</h2>
+  <p class="lead">Companies in the wind, automotive, aerospace and robotics sectors, and government and private agencies, can support the conference and meet researchers, students and decision-makers in one place.</p>
+  <div class="tiers" id="tiers"></div>
+  <p class="dnote">Proposed sponsorship amounts, exclusive of GST, to be confirmed. A detailed sponsorship brochure is available from the secretariat.</p>
+  <h3 style="margin-top:26px">Organisations we invite to take part</h3>
+  <div class="partners"><span>Wind turbine OEMs and component makers</span><span>Wind and solar developers</span><span>Structural and wind consultancies</span><span>Wind-tunnel and test labs</span><span>CAE and software companies</span><span>Automotive and EV companies</span><span>Robotics and drone companies</span><span>Government R&amp;D laboratories</span><span>Standards and certification bodies</span><span>Meteorological and disaster agencies</span><span>Funding agencies</span><span>Startups</span></div>
+  <div class="logos" aria-label="Sponsor logo spaces"><div>Platinum partner</div><div>Gold partner</div><div>Gold partner</div><div>Silver partner</div><div>Silver partner</div><div>Exhibitor</div></div>
+ </div>
+</section>
+
+<style>
+.venue{background:var(--sky);color:#fff}
+.venue .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.venue p{opacity:.93}
+.facts{display:grid;gap:10px}
+.facts div{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 16px}
+.facts b{display:block}
+@media(max-width:820px){.venue .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band venue" id="venue">
+ <div class="wrap">
+  <div>
+   <h2>Bengaluru in November</h2>
+   <p>India's technology capital, home to aerospace, wind-energy, automotive and manufacturing companies and many national research laboratories. November is cool and dry, around 16–27 °C (approximate), which makes it pleasant for travel.</p>
+   <p>Jointly organised by M S Ramaiah Institute of Technology (MSRIT), Bengaluru, and the Faculty of Engineering and Technology, M S Ramaiah University of Applied Sciences, Ramaiah Technology Campus, Peenya, Bengaluru. Venue details for the sessions on the two campuses, and accommodation partners, will be posted here.</p>
+  </div>
+  <div class="facts">
+   <div><b>Airport</b>Kempegowda International Airport (BLR), with direct flights to major Asian, European and Middle-East hubs</div>
+   <div><b>Visa</b>International delegates can apply for an Indian conference visa; invitation letters are issued after registration</div>
+   <div><b>Accommodation</b>Discounted rates at partner hotels near the venue (list to follow)</div>
+   <div><b>Technical visits</b>Optional visits to wind-tunnel, automotive test and wind-farm facilities on 21 November</div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px}
+.contact dt{color:var(--mute)}.contact dd{margin:0;font-weight:500}
+.contact dd span.blank{color:var(--mute);font-weight:400}
+footer{background:#0b2236;color:#cfe1ee;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Contact the secretariat</h2>
+   <p class="lead">For papers, registration, sponsorship, special sessions or visa letters.</p>
+  </div>
+  <dl id="cdl"></dl>
+ </div>
+</section>
+<footer class="band" style="padding-block:24px">
+ <div class="wrap"><span>WEIA 2027 · International Conference on Wind Engineering and Industrial Aerodynamics · 18–20 November 2027 · Jointly organised by M S Ramaiah Institute of Technology and the Faculty of Engineering and Technology, Ramaiah Technology Campus, Peenya, Bengaluru</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script>
+{
+/* ============ EDIT THESE LINKS BEFORE PUBLISHING ============ */
+const CONFIG = {
+  registration: "",   // e.g. Google / Microsoft Forms link
+  payment: "",        // e.g. Razorpay / institutional payment gateway link
+  submission: "",     // e.g. Microsoft CMT / EasyChair / OpenReview link
+  template: "",       // link to the paper template (Word / LaTeX)
+  email: "",          // conference email address
+  phone: "",          // secretariat phone
+  convener: ""        // convener name
+};
+/* ============================================================ */
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const tracks = [
+ {n:"T1", d:"Civil,Aerospace,Science", g:"Foundations", t:"Wind climate and extreme winds", k:["Atmospheric boundary layer and turbulence","Tropical cyclones, thunderstorms and downbursts","Non-synoptic and non-stationary winds","Extreme-value analysis and design wind speeds","Climate change and future wind hazards"]},
+ {n:"T2", d:"Civil,Aerospace,Mechanical,Architecture", g:"Foundations", t:"Bluff-body aerodynamics and wind loads", k:["Wind loads on buildings, roofs and cladding","Wind-tunnel testing and similitude","Codes and standards, including IS 875 (Part 3)","Interference and shielding effects","Wind-driven rain and debris"]},
+ {n:"T3", d:"Civil,Mechanical,Aerospace", g:"Foundations", t:"Aeroelasticity and structural dynamics", k:["Tall buildings, towers, chimneys and masts","Long-span and cable-supported bridges","Transmission lines and lattice structures","Vortex shedding, galloping and flutter","Dampers, TMDs and vibration control"]},
+ {n:"T4", d:"Aerospace,Mechanical,Civil,Design", g:"Industrial aerodynamics", t:"Industrial aerodynamics of plants and infrastructure", k:["Cooling towers, stacks and industrial plants","Ventilation, dust and pollutant dispersion","Rail aerodynamics and tunnels","Solar arrays, heliostats and canopies","Airport and port ground-wind effects"]},
+ {n:"T5", d:"CSE,Aerospace,Mechanical,Civil,ECE,Automotive", g:"Technology", t:"Computational wind engineering and AI", k:["LES, hybrid RANS–LES and inflow generation","Machine-learning surrogates and PINNs","Digital twins of structures and wind farms","Uncertainty quantification and optimisation","GPU and high-performance computing"]},
+ {n:"T6", d:"EEE,CSE,Civil,Science,ECE,Robotics", g:"Technology", t:"Sensing, monitoring and experiments", k:["LiDAR, SODAR and drone-based measurement","Structural health monitoring and IoT","Full-scale field campaigns and data sets","Advanced wind-tunnel and PIV methods","Edge computing for real-time monitoring"]},
+ {n:"T7", d:"Mechanical,EEE,Aerospace,ECE", g:"Technology", t:"Wind energy systems", k:["Onshore, offshore and floating turbines","Blade aerodynamics and aeroelastic design","Wakes, farm layout and control","Wind resource assessment and forecasting","Reliability, O&M and grid integration"]},
+ {n:"T8", d:"Civil,Science,CSE,Architecture,Design", g:"Interdisciplinary", t:"Urban wind, climate and health", k:["Pedestrian comfort and safety","Natural ventilation and indoor air","Urban heat island and outdoor thermal comfort","Air quality, airborne disease and dispersion","Wind-aware urban planning and smart cities"]},
+ {n:"T9", d:"Civil,Science,CSE,Architecture", g:"Interdisciplinary", t:"Multi-hazard resilience and risk", k:["Cyclone, storm-surge and flood interaction","Fragility, vulnerability and loss models","Early warning and disaster management","Insurance, risk finance and policy","Resilient housing and critical infrastructure"]},
+ {n:"T10", d:"Automotive,Mechanical,Aerospace,Design,CSE", g:"Industrial aerodynamics", t:"Automotive and vehicle aerodynamics", k:["Drag reduction and EV range","Cross-wind stability and vehicle safety","Aeroacoustics and wind noise","Thermal management and cooling flows","Trucks, buses, platooning and motorsport"]},
+ {n:"T11", d:"Robotics,Aerospace,ECE,CSE,Mechanical,Automotive", g:"Industrial aerodynamics", t:"Robotics, drones and autonomous systems in wind", k:["UAV and aerial-robot flight in gusty and urban wind","Robotic inspection of blades, towers and bridges","Wind-aware path planning and control","Drones and robots as wind sensors","Autonomous and automated wind-tunnel testing"]},
+ {n:"T12", d:"Civil,Mechanical,EEE,Science,Architecture,Design", g:"Interdisciplinary", t:"Sustainability, economics and policy", k:["Life-cycle assessment and embodied carbon","Blade recycling and circular economy","Techno-economics and levelised cost","Standards, certification and regulation","Skills, workforce and engineering education"]}
+];
+const groups = ["All","Foundations","Technology","Industrial aerodynamics","Interdisciplinary"];
+const DISC = ["Civil","Architecture","Aerospace","Mechanical","Automotive","Robotics","EEE","ECE","CSE","Design","Science"];
+let cur = "All", dcur = "All disciplines";
+const methods = [
+ ["Digital twin","Live virtual replicas of structures, turbines, farms and plants, fed by sensor data"],
+ ["Artificial intelligence","Machine learning, physics-informed networks, surrogates and decision support"],
+ ["Modelling","Analytical, statistical, reduced-order and system-level models"],
+ ["Experimental","Wind-tunnel, water-tunnel, shake-table, material and laboratory testing"],
+ ["Numerical","CFD, FEM, fluid–structure interaction and high-performance computing"],
+ ["Field study","Full-scale monitoring, site measurements, surveys and post-event damage studies"]];
+const discs = [
+ ["Civil","Structures, bridges, towers, codes, urban wind, resilience"],
+ ["Architecture","Wind-responsive building form, façades, natural ventilation, climate-sensitive urban design"],
+ ["Aerospace","Aerodynamics, aeroelasticity, UAV-based sensing, wind tunnels"],
+ ["Mechanical","Turbomachinery, wind turbines, fluid–structure interaction, thermal-fluid systems"],
+ ["Automotive","Vehicle aerodynamics, EV efficiency, cross-wind safety, aeroacoustics"],
+ ["Robotics","Aerial robots and drones, robotic inspection, autonomous control in wind"],
+ ["EEE","Wind power conversion, power electronics, grid integration, protection"],
+ ["ECE","Sensors, wireless monitoring networks, embedded systems, radar and LiDAR signal processing"],
+ ["CSE","AI and ML, digital twins, HPC, data platforms, IoT and edge"],
+ ["Design","Product and industrial design, turbine and vehicle styling, human-centred and sustainable design"],
+ ["Science","Atmospheric physics, meteorology, mathematics, materials, environment"]];
+document.getElementById('methods').innerHTML = methods.map(m=>`<div class="m"><b>${m[0]}</b><span>${m[1]}</span></div>`).join('');
+document.getElementById('discs').innerHTML = discs.map(m=>`<div class="d"><b>${m[0]}</b><span>${m[1]}</span></div>`).join('');
+const dchips = document.getElementById('dchips');
+const chips = document.getElementById('chips'), tg = document.getElementById('tgrid');
+function drawTracks(){
+  dchips.innerHTML = ["All disciplines",...DISC].map(g => `<button type="button" id="dchip-${g.replace(/\W+/g,'-').toLowerCase()}" aria-pressed="${g===dcur}">${esc(g)}</button>`).join('');
+  chips.innerHTML = groups.map(g => `<button type="button" id="chip-${g.replace(/\W+/g,'-').toLowerCase()}" aria-pressed="${g===cur}">${esc(g)}</button>`).join('');
+  tg.innerHTML = tracks.filter(t => (cur==="All" || t.g===cur) && (dcur==="All disciplines" || t.d.split(",").includes(dcur))).map(t => `<article class="card"><div class="k"><span class="n">${t.n}</span><span class="tag">${esc(t.g)}</span></div><h3>${esc(t.t)}</h3><ul>${t.k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="ds">${t.d.split(',').map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('') || '<p>No track matches both filters.</p>';
+}
+chips.addEventListener('click', e => { const b = e.target.closest('button'); if(!b) return; cur = b.textContent; drawTracks(); });
+dchips.addEventListener('click', e => { const b = e.target.closest('button'); if(!b) return; dcur = b.textContent; drawTracks(); });
+drawTracks();
+
+const dates = [
+ ["1 Mar 2027","Call for papers opens"],
+ ["15 Jun 2027","Abstract deadline"],
+ ["31 Jul 2027","Full paper deadline"],
+ ["15 Sep 2027","Acceptance notice"],
+ ["10 Oct 2027","Camera-ready and early-bird registration"],
+ ["18–20 Nov 2027","Conference (workshops 17 Nov)",1]
+];
+document.getElementById('tl').innerHTML = dates.map(d => `<div class="${d[2]?'hot':''}"><b>${d[0]}</b><span>${d[1]}</span></div>`).join('');
+
+const journals = [
+ {j:"Journal of Wind Engineering and Industrial Aerodynamics", p:"Elsevier", f:["T1","T2","T3","T4","T5","T8"]},
+ {j:"Wind and Structures", p:"Techno-Press", f:["T2","T3","T5","T6"]},
+ {j:"Wind Energy", p:"Wiley", f:["T7","T5"]},
+ {j:"Wind Engineering", p:"SAGE", f:["T7","T1","T6"]},
+ {j:"Building and Environment", p:"Elsevier", f:["T8","T4","T12"]},
+ {j:"Renewable Energy", p:"Elsevier", f:["T7","T12"]},
+ {j:"Journal of Fluids and Structures", p:"Elsevier", f:["T3","T4","T10"]},
+ {j:"Aerospace Science and Technology", p:"Elsevier", f:["T4","T5","T11"]},
+ {j:"Robotics and Autonomous Systems", p:"Elsevier", f:["T11"]},
+ {j:"Drones", p:"MDPI", f:["T11","T6"]},
+ {j:"Journal of The Institution of Engineers (India): Series A", p:"Springer", f:["T2","T3","T9"]}
+];
+document.getElementById('jgrid').innerHTML = journals.map(x => `<div class="j"><b>${esc(x.j)}</b><span class="pub">${esc(x.p)}</span><div class="fit">Suits ${x.f.map(f=>`<span>${f}</span>`).join('')}</div></div>`).join('');
+
+const fees = [
+ ["Students","UG, PG and PhD scholars (ID required)","₹ 4,000","₹ 5,000","US$ 150","US$ 200"],
+ ["Faculty and researchers","Academic institutions and research labs","₹ 7,500","₹ 9,000","US$ 300","US$ 375"],
+ ["Industry professionals","Companies, consultancies and PSUs","₹ 12,000","₹ 15,000","US$ 450","US$ 550"],
+ ["Attendee (no paper)","Any category, without presenting","₹ 3,000","₹ 4,000","US$ 120","US$ 150"],
+ ["Online presentation","Virtual presenters, any category","₹ 3,500","₹ 4,500","US$ 120","US$ 160"]
+];
+document.querySelector('#fees tbody').innerHTML = fees.map(r => `<tr><td><b>${r[0]}</b><span>${r[1]}</span></td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join('');
+
+const tiers = [
+ ["Platinum","₹ 5,00,000",["Co-branding on all materials","Keynote slot and panel seat","Premium exhibition booth","8 delegate passes"],1],
+ ["Gold","₹ 3,00,000",["Logo on website, banners and kit","Industry session talk","Exhibition booth","5 delegate passes"]],
+ ["Silver","₹ 1,50,000",["Logo on website and banners","Exhibition table","3 delegate passes"]],
+ ["Exhibitor","₹ 75,000",["Exhibition booth for 3 days","2 delegate passes"]],
+ ["Session / award sponsor","₹ 50,000",["Named best-paper award or session","Logo at the session","1 delegate pass"]]
+];
+document.getElementById('tiers').innerHTML = tiers.map(t => `<div class="tier ${t[3]?'top':''}"><h3 style="margin:0">${t[0]}</h3><div class="amt">${t[1]}</div><ul>${t[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+function setLink(id, url, noteId, msg){
+  const a = document.getElementById(id), n = noteId && document.getElementById(noteId);
+  if(url){ a.href = url; }
+  else { a.removeAttribute('href'); a.setAttribute('aria-disabled','true'); a.style.opacity = .55; a.style.cursor = 'not-allowed'; if(n) n.textContent = msg; }
+}
+setLink('lnk-reg', CONFIG.registration, 'note-reg', 'The registration form opens on 1 March 2027.');
+setLink('lnk-pay', CONFIG.payment, 'note-pay', 'The payment link opens with registration.');
+setLink('lnk-submit', CONFIG.submission, 'note-submit', 'The submission portal and template open with the call for papers on 1 March 2027.');
+setLink('lnk-tpl', CONFIG.template);
+
+const blank = '<span class="blank">to be announced</span>';
+document.getElementById('cdl').innerHTML =
+  `<dt>Convener</dt><dd>${CONFIG.convener?esc(CONFIG.convener):blank}</dd>`+
+  `<dt>Email</dt><dd>${CONFIG.email?`<a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`:blank}</dd>`+
+  `<dt>Phone</dt><dd>${CONFIG.phone?esc(CONFIG.phone):blank}</dd>`+
+  `<dt>Organisers</dt><dd>M S Ramaiah Institute of Technology, MSR Nagar, Bengaluru<br>Faculty of Engineering and Technology, M S Ramaiah University of Applied Sciences, Ramaiah Technology Campus, Peenya, Bengaluru</dd>`;
+}
+</script>
+</body>
+</html>
